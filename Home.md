@@ -22,7 +22,7 @@ Bureau of Land Management Sites -
 
 Bureau of Reclamation - https://instagram.com/bureau_of_reclamation/
 
-![](https=2//igcdn-photos-a-a=1akamaihd=1net/hphotos-ak-xaf1/t51=12885-15/11356981_850797598331712_220079729_n=1jpg.2)
+![](https://igcdn-photos-a-a.akamaihd.net/hphotos-ak-xaf1/t51.2885-15/11356981_850797598331712_220079729_n.jpg)
 
 # Miscellaneous, Select Images
 
