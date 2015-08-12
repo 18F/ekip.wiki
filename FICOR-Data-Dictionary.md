@@ -2,8 +2,10 @@
 
 
 ## FICOR Fields
-EntityID - Unique Identifier assigned by our team.  No official use.	
+EntityID - Unique Identifier assigned by our team.  No official use.
+	
 AGENCY	- U.S. land management agency responsible for running the site.
+
 NAME - Name of the site (e.g. Jemez National Recreation Area).	
 YOUTH_FACI - Describes youth-friendly facilities available on-site.
 THRIRTYFIV - Identifies whether or not the location can support more than 35 fourth grade visitors at one time.	
