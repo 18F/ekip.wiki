@@ -6,9 +6,9 @@
 `EntityID - Unique Identifier assigned by our team.  No official use.`	
 `AGENCY	- U.S. land management agency responsible for running the site.'
 `NAME - Name of the site (e.g. Jemez National Recreation Area)'	
-`YOUTH_FACI - Describes youth-friendly facilities available on-site.`
-`THRIRTYFIV - Identifies whether or not the location can support more than 35 fourth grade visitors at one time.`	
-`FRTHGRD_RE - Types of recreational, educational and/or interpretive activities available for 4th grade visitors.'	
+`YOUTH_FACI - Describes youth-friendly facilities available on-site.`<br>
+`THRIRTYFIV - Identifies whether or not the location can support more than 35 fourth grade visitors at one time.`<br>	
+`FRTHGRD_RE - Types of recreational, educational and/or interpretive activities available for 4th grade visitors.'<br>	
 `AVAIL_STAF - Staff available to work with 4th grade visitors.'	
 `BEST_TIMES - Identifies best times of the year for 4th graders to visit.'	
 `WEBSITE	- Website that provides information about the site and about planning a visit.'
