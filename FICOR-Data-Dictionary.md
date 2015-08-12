@@ -3,9 +3,9 @@
 
 
 ## FICOR Fields
-`EntityID - Unique Identifier assigned by our team.  No official use.`	
-`AGENCY	- U.S. land management agency responsible for running the site.'
-`NAME - Name of the site (e.g. Jemez National Recreation Area)'	
+`EntityID - Unique Identifier assigned by our team.  No official use.`	<br>
+`AGENCY	- U.S. land management agency responsible for running the site.'<br>
+`NAME - Name of the site (e.g. Jemez National Recreation Area)'	<br>
 `YOUTH_FACI - Describes youth-friendly facilities available on-site.`<br>
 `THRIRTYFIV - Identifies whether or not the location can support more than 35 fourth grade visitors at one time.`<br>	
 `FRTHGRD_RE - Types of recreational, educational and/or interpretive activities available for 4th grade visitors.'<br>	
