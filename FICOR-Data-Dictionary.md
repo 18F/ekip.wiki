@@ -3,8 +3,8 @@
 
 
 ## FICOR Fields
-`EntityID	
-AGENCY	
+`EntityID - Unique Identifier assigned by our team.  No official use.`	
+`AGENCY	
 NAME	
 YOUTH_FACI	
 THRIRTYFIV	
