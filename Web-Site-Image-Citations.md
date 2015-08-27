@@ -1,0 +1,1 @@
+![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-1.jpg)
