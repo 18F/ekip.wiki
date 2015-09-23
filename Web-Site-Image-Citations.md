@@ -64,6 +64,16 @@ Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 
 ### Secondary Images
 
+![](https://s3.amazonaws.com/ekip-prod/img/parents-fishing.jpg)
+
+Provided by: Martha Nudel
+Chief, Branch of Communications
+National Wildlife Refuge System
+Falls Church, VA
+http://www.fws.gov/refuges/
+
+Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
+
 # Plan Your Trip
 
 ## Hero Image
