@@ -38,6 +38,11 @@ US Army Corps of Engineers
 
 ## Secondary Images
 
+![](https://s3.amazonaws.com/ekip-prod/img/how-it-works-plan.jpg)
+Provided by: Mary Coulombe, Chief, Natural Resources Management
+US Army Corps of Engineers
+Meta: CORPS_KIDS_IN_TENT_URBAN.jpg
+
 ### Plan a Trip
 
 ### Hit the Road
@@ -56,7 +61,7 @@ US Army Corps of Engineers
 
 [Bureau of Land Management Flickr Account](https://www.flickr.com/photos/mypubliclands/)  
 [Cedar Mesa in Utah](https://www.flickr.com/photos/mypubliclands/20075999991/in/photolist-wCttJd-vHVsKc-wGLdpX-wA3KmT-wENasc-wk3Voo-wC9PAF-wi5oaa-wzmfNL-wAYgEo-vLjrQD-wqzwRE-wi5opZ-wzw12m-whEjcN-wzw3wS-whXDt1-wxftwf-wxfuUq-vCGwKc-wGLeUR-wESz6s-wHcac4-wHcaDB-wzhgKc-whxSJs-wCttFY-wErJc3-vKTe9g-vCg3hm-whMtJv-wCjLoi-wzKJNc-wqgqjB-wq9wHw-wErQWq-wq9HdG-wq9inJ-wGj7ab-wCjxZa-vHqV31-wz9r1x-wq9oEN-wz9FYt)  
-Photographer: Hanna Cowan  
+Photographer: Hanna Cowan, BLM Utah
 Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 
 # Parents Page
@@ -78,6 +83,10 @@ Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
 # Plan Your Trip
 
 ## Hero Image
+
+[Bureau of Land Management Flickr Account](https://www.flickr.com/photos/mypubliclands/) 
+![Vermilion Cliffs National Monument, Arizona](https://www.flickr.com/photos/mypubliclands/16296469186/in/photolist-qQ4EwE-qzUifX-qzSRxi-fqobxt-r5sFbR-q8B1Ks-fkfhUy-uqE1Rp-uH7er2-eTW28i-uN1G5m-fk1ZwZ-fk12JZ-qV5hEJ-fqNRY6-qzWTbi-npSNa7-npSMS3-nGaSVy-qKt7aQ-qzUiXi-qPi9jH-fm1d86-fogTaX-fmv4ti-qLzGd9-pD41CW-fotGi3-fmDyRx-s9ss2r-fqNGGK-qE4W7Z-x65p5M-yDb9yG-yFuxWz-ezJ4Bp-ezLhrE-qzUi4p-pVmv6Y-qzWThk-p7JKn6-pLdSNf-fogQCi-fbVxmp-qxKBBV-qjPyFW-qH9KB7-qwRbVr-ftMn12-oKYHyJ)  
+Photographer: Bob Wick, BLM Wilderness Specialist
 
 ### Secondary Images
 
