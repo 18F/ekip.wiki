@@ -44,16 +44,16 @@ US Army Corps of Engineers
 
 ## Secondary Images
 
-@ericronne
+### Plan a Trip
 
 ![](https://s3.amazonaws.com/ekip-prod/img/how-it-works-plan.jpg)  
 Provided by: Mary Coulombe, Chief, Natural Resources Management  
 US Army Corps of Engineers  
 Meta: CORPS_KIDS_IN_TENT_URBAN.jpg
 
-### Plan a Trip
-
 ### Hit the Road
+
+@ericronne
 
 # Get Your Pass
 
