@@ -88,6 +88,7 @@ National Wildlife Refuge System
 Falls Church, VA  
 http://www.fws.gov/refuges/ 
 
+Credit: USFWS Photo by Carl Zitsman
 Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
 
 # Plan Your Trip
