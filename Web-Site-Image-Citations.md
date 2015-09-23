@@ -40,7 +40,8 @@ US Army Corps of Engineers
 
 ## Hero Image
 
-@ericronne
+USDA Forest Service Alaska - [Flickr](https://www.flickr.com/photos/alaska_region/)
+[Starrigavan Creek Cabin](https://www.flickr.com/photos/alaska_region/8078592540)
 
 ## Secondary Images
 
