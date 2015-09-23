@@ -18,7 +18,7 @@ Avaliable on Flickr - Mt. Ranier Event
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-2.jpg)
 
-Provided by: Mary Coulombe, Chief, Natural Resources Management
+Provided by: Mary Coulombe, Chief, Natural Resources Management  
 US Army Corps of Engineers
 E101770-1_jpg.jpg
 
