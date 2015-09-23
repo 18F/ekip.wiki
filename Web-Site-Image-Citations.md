@@ -2,9 +2,9 @@
 
 ## Hero Image
 
-From: [Grand Canyon NPS Flickr Account](https://www.flickr.com/photos/grand_canyon_nps/)
-National Park Service
-Available [here](https://www.flickr.com/photos/grand_canyon_nps/17959400760/sizes/o/).
+From: [Grand Canyon NPS Flickr Account](https://www.flickr.com/photos/grand_canyon_nps/)  
+National Park Service  
+Available [here](https://www.flickr.com/photos/grand_canyon_nps/17959400760/sizes/o/).  
 
 ## Secondary Images
 
