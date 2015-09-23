@@ -1,3 +1,9 @@
+# Landing Page
+
+## Hero Image
+
+## Secondary Images
+
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-1.jpg)
 
 Provided by: Agency Photographer
