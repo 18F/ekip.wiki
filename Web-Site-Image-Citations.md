@@ -2,6 +2,8 @@
 
 ## Hero Image
 
+@ericronne
+
 ## Secondary Images
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-1.jpg)
@@ -36,7 +38,11 @@ US Army Corps of Engineers
 
 ## Hero Image
 
+@ericronne
+
 ## Secondary Images
+
+@ericronne
 
 ![](https://s3.amazonaws.com/ekip-prod/img/how-it-works-plan.jpg)  
 Provided by: Mary Coulombe, Chief, Natural Resources Management  
@@ -50,6 +56,8 @@ Meta: CORPS_KIDS_IN_TENT_URBAN.jpg
 # Get Your Pass
 
 ## Hero Image
+
+@ericronne
 
 # 4th Grader Workflow
 
@@ -67,6 +75,8 @@ Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 # Parents Page
 
 ## Hero Image
+
+@ericronne
 
 ### Secondary Images
 
@@ -89,6 +99,8 @@ Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
 Photographer: Bob Wick, BLM Wilderness Specialist
 
 ### Secondary Images
+
+@ericronne
 
 # Plan a Field Trip
 
@@ -115,5 +127,4 @@ Provided by: Diane Ligget
 National Park service  
 Kids Camp Science Fun.jpg  
 Meta: NPS_PLAYING_IN_WATER_DENA-Kids Camp Science Fun.jpg
-
 
