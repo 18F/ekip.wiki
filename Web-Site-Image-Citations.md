@@ -6,10 +6,14 @@
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-1.jpg)
 
-Provided by: Agency Photographer
-Department of the Interior
-Taken August, 201s
-Avaliable on Flickr - Mt. Ranier Event
+Provided by: Agency Photographer  
+
+Department of the Interior  
+
+Taken August, 201s  
+
+Avaliable on Flickr - Mt. Ranier Event  
+
 20641478509_c7dc91bafe_o.jpg
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-2.jpg)
