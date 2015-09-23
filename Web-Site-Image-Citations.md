@@ -54,7 +54,9 @@ Meta: CORPS_KIDS_IN_TENT_URBAN.jpg
 
 ### Hit the Road
 
-@ericronne
+[Hit the Road Image](https://s3.amazonaws.com/ekip-prod/img/how-it-works-road.png)
+Source: http://www.fws.gov/refuge/Two_Ponds/visit/plan_your_visit.html
+U.S. Fish and Wildlife Service
 
 # Get Your Pass
 
