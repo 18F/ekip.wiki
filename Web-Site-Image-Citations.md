@@ -78,7 +78,9 @@ Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 
 ## Hero Image
 
-@ericronne
+U.S. Department of the Interior: [Flickr] (https://www.flickr.com/photos/usinterior/)
+[Yosemite National Park](https://www.flickr.com/photos/usinterior/9293349291/in/album-72157634603647667/)
+Photographer: Rebecca Graham
 
 ### Secondary Images
 
@@ -103,7 +105,9 @@ Photographer: Bob Wick, BLM Wilderness Specialist
 
 ### Secondary Images
 
-@ericronne
+U.S. Department of the Interior: [Flickr] (https://www.flickr.com/photos/usinterior/)
+[Yosemite National Park](https://www.flickr.com/photos/usinterior/9293349291/in/album-72157634603647667/)
+Photographer: Rebecca Graham
 
 # Plan a Field Trip
 
