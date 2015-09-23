@@ -7,13 +7,9 @@
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-1.jpg)
 
 Provided by: Agency Photographer  
-
 Department of the Interior  
-
-Taken August, 201s  
-
+Taken August, 2015  
 Avaliable on Flickr - Mt. Ranier Event  
-
 20641478509_c7dc91bafe_o.jpg
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-2.jpg)
@@ -24,9 +20,10 @@ E101770-1_jpg.jpg
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-3.jpg)
 
-Provided by: Carol Kavanagh - NOAA Federal
-Father/son fishing (California)
-Mason Nunn visiting from Colorado gets a little help from his dad on a big fish while fishing in Channel Islands National Marine Sanctuary. Credit: Sanctuary Classic
+Provided by: Carol Kavanagh - NOAA Federal  
+Father/son fishing (California)  
+Mason Nunn visiting from Colorado gets a little help from his dad on a big fish while fishing in Channel Islands  National Marine Sanctuary.  
+Credit: Sanctuary Classic  
 http://sanctuaries.noaa.gov/news/press/2015/fishing-cinms-sanctuary-classic-450.jpg
 
 ![](https://s3.amazonaws.com/ekip-staging/img/landing-kids-4.jpg)
@@ -57,9 +54,9 @@ US Army Corps of Engineers
 
 ## Hero Image
 
-[Bureau of Land Management Flickr Account](https://www.flickr.com/photos/mypubliclands/)
-[Cedar Mesa in Utah](https://www.flickr.com/photos/mypubliclands/20075999991/in/photolist-wCttJd-vHVsKc-wGLdpX-wA3KmT-wENasc-wk3Voo-wC9PAF-wi5oaa-wzmfNL-wAYgEo-vLjrQD-wqzwRE-wi5opZ-wzw12m-whEjcN-wzw3wS-whXDt1-wxftwf-wxfuUq-vCGwKc-wGLeUR-wESz6s-wHcac4-wHcaDB-wzhgKc-whxSJs-wCttFY-wErJc3-vKTe9g-vCg3hm-whMtJv-wCjLoi-wzKJNc-wqgqjB-wq9wHw-wErQWq-wq9HdG-wq9inJ-wGj7ab-wCjxZa-vHqV31-wz9r1x-wq9oEN-wz9FYt)
-Photographer: Hanna Cowan
+[Bureau of Land Management Flickr Account](https://www.flickr.com/photos/mypubliclands/)  
+[Cedar Mesa in Utah](https://www.flickr.com/photos/mypubliclands/20075999991/in/photolist-wCttJd-vHVsKc-wGLdpX-wA3KmT-wENasc-wk3Voo-wC9PAF-wi5oaa-wzmfNL-wAYgEo-vLjrQD-wqzwRE-wi5opZ-wzw12m-whEjcN-wzw3wS-whXDt1-wxftwf-wxfuUq-vCGwKc-wGLeUR-wESz6s-wHcac4-wHcaDB-wzhgKc-whxSJs-wCttFY-wErJc3-vKTe9g-vCg3hm-whMtJv-wCjLoi-wzKJNc-wqgqjB-wq9wHw-wErQWq-wq9HdG-wq9inJ-wGj7ab-wCjxZa-vHqV31-wz9r1x-wq9oEN-wz9FYt)  
+Photographer: Hanna Cowan  
 Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 
 # Parents Page
@@ -70,11 +67,11 @@ Meta: BLM_FLICKR_DWELLINGS_Hannah Cowan BLM Utah_HERO.jpg
 
 ![](https://s3.amazonaws.com/ekip-prod/img/parents-fishing.jpg)
 
-Provided by: Martha Nudel
-Chief, Branch of Communications
-National Wildlife Refuge System
-Falls Church, VA
-http://www.fws.gov/refuges/
+Provided by: Martha Nudel  
+Chief, Branch of Communications  
+National Wildlife Refuge System  
+Falls Church, VA  
+http://www.fws.gov/refuges/ 
 
 Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
 
@@ -92,17 +89,17 @@ Meta:NPS_USFWS Family Fishing 11651_HERO.jpg
 
 ## Hero Image
 
-Provided by: Diane Ligget
-National Park service
+Provided by: Diane Ligget  
+National Park service  
 Meta: NPS_KIDS_CANOING_North cascades Wild_HERO.jpg
 
 ### Secondary Image
 
 ![](https://s3.amazonaws.com/ekip-prod/img/about-kids.jpg)
 
-Provided by: Diane Ligget
-National Park service
-Kids Camp Science Fun.jpg
+Provided by: Diane Ligget  
+National Park service  
+Kids Camp Science Fun.jpg  
 Meta: NPS_PLAYING_IN_WATER_DENA-Kids Camp Science Fun.jpg
 
 
