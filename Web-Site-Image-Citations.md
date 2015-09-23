@@ -62,7 +62,8 @@ U.S. Fish and Wildlife Service
 
 ## Hero Image
 
-@ericronne
+U.S. Department of Agriculture - [Flickr](https://www.flickr.com/photos/usdagov/)
+[The Ocoee Scenic Byway], Cherokee National Forest (https://www.flickr.com/photos/usdagov/8010700237/)
 
 # 4th Grader Workflow
 
