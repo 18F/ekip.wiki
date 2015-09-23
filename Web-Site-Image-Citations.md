@@ -30,3 +30,58 @@ http://sanctuaries.noaa.gov/news/press/2015/fishing-cinms-sanctuary-classic-450.
 Provided by: Mary Coulombe, Chief, Natural Resources Management
 US Army Corps of Engineers
 000000-43_jpg.jpg
+
+# How it works Page
+
+## Hero Image
+
+## Secondary Images
+
+### Plan a Trip
+
+### Hit the Road
+
+# Get Your Pass
+
+## Hero Image
+
+# 4th Grader Workflow
+
+### Activity Photos
+
+# Educator Workflow
+
+## Hero Image
+
+
+
+# Parents Page
+
+## Hero Image
+
+### Secondary Images
+
+# Plan Your Trip
+
+## Hero Image
+
+### Secondary Images
+
+# Plan a Field Trip
+
+## Hero Image
+
+# About Page
+
+## Hero Image
+
+### Secondary Image
+
+![](https://s3.amazonaws.com/ekip-prod/img/about-kids.jpg)
+
+Provided by: Diane Ligget
+National Park service
+Kids Camp Science Fun.jpg
+Meta: NPS_PLAYING_IN_WATER_DENA-Kids Camp Science Fun.jpg
+
+
