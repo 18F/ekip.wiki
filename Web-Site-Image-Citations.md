@@ -2,7 +2,9 @@
 
 ## Hero Image
 
-@ericronne
+From: [Grand Canyon NPS Flickr Account](https://www.flickr.com/photos/grand_canyon_nps/)
+National Park Service
+Available [here](https://www.flickr.com/photos/grand_canyon_nps/17959400760/sizes/o/).
 
 ## Secondary Images
 
@@ -128,4 +130,3 @@ Provided by: Diane Ligget
 National Park service  
 Kids Camp Science Fun.jpg  
 Meta: NPS_PLAYING_IN_WATER_DENA-Kids Camp Science Fun.jpg
-
