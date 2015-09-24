@@ -1,4 +1,4 @@
-#Every Kid in a Park Wiki
+#Every Kid in a Park
 
 ##Introduction
 
